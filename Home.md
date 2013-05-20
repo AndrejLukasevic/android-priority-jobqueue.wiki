@@ -8,3 +8,4 @@ Welcome to the android-priority-jobqueue wiki
 - Improve performance
 - Write concurrency tests
 - Provide an interface to wake up the app for long time delayed jobs
+- Ability to group jobs so that they won't run in parallel
