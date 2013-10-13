@@ -1,8 +1,8 @@
 Welcome to the android-priority-jobqueue wiki
 
-[configuring job manager](configuration)
+[configuring job manager](wiki/configuration)
 
-[faq](faq)
+[faq](wiki/faq)
 
 [JavaDoc](http://path.github.io/android-priority-jobqueue/javadoc/index.html)
 
