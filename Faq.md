@@ -14,7 +14,7 @@ This is why we highly discourage usage of callbacks and we never use them other 
 #### Why not use just a Service ?
 
 * First of all, you can run Job Manager inside a service or not, is completely up to you. We didn't want to enforce anything.
-If you want to compare job Manager with a service, here are the extras you get:
+If you want to compare Job Manager with a service, here are the extras you get:
 
 * Job Manager takes care of persisting your jobs on disk. So if your user sent a comment, when job's `onAdded` method is called, you know it is on disk and will eventually get synced back to your server. 
 
