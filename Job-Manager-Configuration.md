@@ -1,7 +1,5 @@
 There is no one fits for all solution, especially for a Job Manager. This is why we tried to keep it as flexible as possible.
 
-There are two things to configure. The Job Manager itself and each job.
-
 while constructing JobManager, you can provide a [Configuration][1] parameter.
 * **Consumer Threads** You can configure [min number of consumer threads][3] or [max number of consumer threads][4] as well as the [keep alive timeout][5] when a thread has no more jobs to consume. JobManager decides when to create a new thread based on the [load factor][11].
 
