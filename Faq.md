@@ -13,13 +13,13 @@ This is why we highly discourage usage of callbacks and we never use them other 
 
 #### Why not use just a Service ?
 
-* First of all, you can run Job Manager inside a service or not, is completely up to you. We didn't want to enforce anything.
-If you want to compare Job Manager with a service, here are the extras you get:
+- First of all, you can run Job Manager inside a service, it is completely up to you. We didn't want to enforce anything.
+If you want to compare Job Manager with a simple service, here are the extras you get:
 
-* Job Manager takes care of persisting your jobs on disk. So if your user sent a comment, when job's `onAdded` method is called, you know it is on disk and will eventually get synced back to your server. 
+  - Job Manager takes care of persisting your jobs on disk. So if your user sent a comment, when job's `onAdded` method is called, you know it is on disk and will eventually get synced back to your server. 
 
-* You can mark your jobs as `requires network`. In this case, Job Manager won't try to run them until network is recovered. 
+  - You can mark your jobs as `requires network`. In this case, Job Manager won't try to run them until network is recovered. 
 
-* You can fine tune job manager depending on your environment. You can change # of concurrent consumers depending on circumstances.
+  - You can fine tune job manager depending on your environment. You can change # of concurrent consumers depending on circumstances.
 
-* You can group certain jobs not to run in parallel. For instance, if you have a messaging client, you can use receiver id  (or conversation id) as the group id of the job so that any message that is sent to that receiver will be sent 1 by 1, first come first serve. On the other hand, if there are messages sent to different conversations, they will be sent in parallel, maximizing network utilization w/o corrupting data. 
+  - You can group certain jobs not to run in parallel. For instance, if you have a messaging client, you can use receiver id  (or conversation id) as the group id of the job so that any message that is sent to that receiver will be sent 1 by 1, first come first serve. On the other hand, if there are messages sent to different conversations, they will be sent in parallel, maximizing network utilization w/o corrupting data. 
