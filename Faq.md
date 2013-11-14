@@ -1,5 +1,3 @@
-### FAQ
-
 #### Why not use AsyncTask or Loaders?
 
 They are OK to offload work to background threads but are not OK to make web requests which are quite unreliable.
