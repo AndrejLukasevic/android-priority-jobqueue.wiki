@@ -1,4 +1,4 @@
-Welcome to the android-priority-jobqueue wiki
+Although Job Manager runs fine out of the box, it is important that you understand how it works and how you can configure it.
 
 [configuring job manager](wiki/Job-Manager-Configuration)
 
@@ -9,9 +9,3 @@ Welcome to the android-priority-jobqueue wiki
 [JavaDoc](http://path.github.io/android-priority-jobqueue/javadoc/index.html)
 
 [Code Coverage] (http://path.github.io/android-priority-jobqueue/coverage-report/index.html)
-
-### TODO
-- Improve performance
-- Write concurrency tests
-- Provide an interface to wake up the app for long time delayed jobs
-- Ability to group jobs so that they won't run in parallel
