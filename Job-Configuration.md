@@ -10,7 +10,7 @@ Jobs have a couple of properties which define their behavior on different cases.
 
 * **Delaying Jobs** Sometimes you want to run a job after some time passes. For instance, you want to acquire GCM tokens and send it to your server when app starts but you don't want it to fight for network with your more important requests. In this case, you can enqueue related job with a delay and Job Manager will wait until it should run. When it is ready to run, other rules still apply (network requirement etc)
 
-* **Retry Logic** If a job throws an exception while running, Job Manager calls [shouldReRunOnThrowable][1] method to decide if the job should be re-tried or cancelled. If job reaches retry limit (by default [20][2]), Job Manager will automatically cancel it without calling [shouldReRunOnThrowable][1] but will call [onCancel][3] method. You can override retry count per job by overriding [getRetryLimi][4] method.
+* **Retry Logic** If a job throws an exception while running, Job Manager calls [shouldReRunOnThrowable][1] method to decide if the job should be re-tried or cancelled. If job reaches retry limit (by default [20][2]), Job Manager will automatically cancel it without calling [shouldReRunOnThrowable][1] but will call [onCancel][3] method. You can override retry count per job by overriding [getRetryLimit][4] method.
 
 [1]: http://path.github.io/android-priority-jobqueue/javadoc/com/path/android/jobqueue/BaseJob.html#shouldReRunOnThrowable(java.lang.Throwable)
 [2]: http://path.github.io/android-priority-jobqueue/javadoc/
