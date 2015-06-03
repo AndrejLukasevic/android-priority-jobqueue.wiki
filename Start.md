@@ -1,0 +1,3 @@
+1. Clone project to folder
+2. Open project using "AndroidStudio"
+3. if console will display error `Error:No such property: GROUP for class: org.gradle.api.publication.maven.internal.ant.DefaultGroovyMavenDeployer` go to `jobmanagerlib` folder open `build.gradle` and comment the line `apply from: 'https://raw.github.com/andrejlukasevic/gradle-mvn-push/master/gradle-mvn-push.gradle'` after successful gradle synchronization uncomment the line.
