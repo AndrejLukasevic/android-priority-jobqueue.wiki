@@ -40,3 +40,5 @@ POM_NAME=Job Queue Library
 POM_ARTIFACT_ID=job-queue-manager
 POM_PACKAGING=aar
 ```
+
+To upload Artifacts to Artifactory run Gradle task "uploadArchives". You can do that by using AndroidStudio, just open Gradle meniu (Gradle logo on the right side of the IDE screen) and run the task bi clicking on it
