@@ -33,6 +33,8 @@ POM_DEVELOPER_NAME=Andrej Lukasevic
 Add generated `gpg` key to the root folder  
 `gpg` key can be generated using [gpg4win](http://www.gpg4win.org/) software  
 
+After generating key, publish it on keys servers.
+
 Add gradle.properties file to the jobmanagerlib model folder with content:
 
 ```
